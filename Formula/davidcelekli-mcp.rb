@@ -9,7 +9,7 @@ class DavidcelekliMcp < Formula
 
   def install
     libexec.install "index.mjs", "package.json", "bin"
-    (bin/"davidcelekli-mcp").write_env_script libexec/"bin/cli.mjs", PATH: "#{Formula["node"].opt_bin}:$PATH"
+    (bin/"davidcelekli-mcp").write_env_script libexec/"bin/cli.mjs", PATH: "#{formula_opt_bin("node")}:$PATH"
   end
 
   test do
