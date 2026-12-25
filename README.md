@@ -3,7 +3,9 @@
 Homebrew formulae by David M. Celekli.
 
 ```bash
-brew install davidcelekli/tap/davidcelekli-mcp
+brew tap davidcelekli/tap
+brew trust davidcelekli/tap      # Homebrew 5 asks you to trust third-party taps once
+brew install davidcelekli-mcp
 ```
 
 | Formula | What it is |
